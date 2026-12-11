@@ -5,7 +5,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-import deepseek_nassim_studio as app   # ← نفس اسم الملف
+import nassim_image_studio as app   # ← الاسم الصحيح
 
 
 class TestHelpers(unittest.TestCase):
@@ -31,7 +31,6 @@ class TestHelpers(unittest.TestCase):
         img = Image.new("RGBA", (5, 5), (0, 0, 0, 0))
         rgb = app.to_rgb(img)
         self.assertEqual(rgb.mode, "RGB")
-        # الشفافية تُركّب على أبيض
         self.assertEqual(rgb.getpixel((0, 0)), (255, 255, 255))
 
     def test_presets_have_free_option(self):
@@ -39,7 +38,9 @@ class TestHelpers(unittest.TestCase):
         self.assertIsNone(app.PRESETS["حر (بدون نسبة)"])
 
     def test_id_card_preset(self):
-        self.assertEqual(app.PRESETS["بطاقة تعريف ID-1 (85.6×54 مم)"], (85.6, 54))
+        self.assertEqual(
+            app.PRESETS["بطاقة تعريف ID-1 (85.6×54 مم)"], (85.6, 54)
+        )
 
 
 if __name__ == "__main__":
