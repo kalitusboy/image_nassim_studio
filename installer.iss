@@ -8,7 +8,7 @@
 #define AppExeName   "NassimImageStudio.exe"
 
 [Setup]
-AppId={{7C2B6F10-9C3A-4B5E-9A41-NASSIMSTUDIO}}
+AppId={{7C2B6F10-9C3A-4B5E-9A41-8F2D0C3A1B5E}}
 AppName={#AppName}
 AppVersion={#AppVersion}
 AppPublisher={#AppPublisher}
@@ -25,7 +25,7 @@ WizardStyle=modern
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 UninstallDisplayIcon={app}\{#AppExeName}
-SetupIconFile=
+; SetupIconFile=assets\app.ico   ← أزل التعليق فقط إذا كان الملف موجوداً فعلاً
 
 [Languages]
 Name: "arabic";  MessagesFile: "compiler:Languages\Arabic.isl"
