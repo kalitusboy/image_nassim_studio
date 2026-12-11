@@ -8,11 +8,11 @@ hiddenimports += collect_submodules('numpy')
 hiddenimports += ['tkinter', 'tkinter.filedialog', 'tkinter.messagebox', 'tkinter.ttk']
 
 datas  = []
-datas += collect_data_files('reportlab')   # يضمن تضمين خطوط PDF
+datas += collect_data_files('reportlab')
 datas += collect_data_files('PIL')
 
 a = Analysis(
-    ['deepseek_nassim_studio.py'],   # ← غيّر الاسم هنا إن أعدت تسمية الملف
+    ['nassim_image_studio.py'],   # ← الاسم الصحيح
     pathex=[],
     binaries=[],
     datas=datas,
@@ -36,7 +36,7 @@ exe = EXE(
     bootloader_ignore_signals=False,
     strip=False,
     upx=True,
-    console=False,            # تطبيق واجهة → بدون نافذة أوامر
+    console=False,
     disable_windowed_traceback=False,
     argv_emulation=False,
     target_arch=None,
